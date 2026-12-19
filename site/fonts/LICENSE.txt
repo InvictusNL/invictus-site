@@ -1,0 +1,3 @@
+Fonts self-hosted from Google Fonts, both SIL Open Font License 1.1:
+- Bricolage Grotesque v9 (Ánimo Studio) - https://fonts.google.com/specimen/Bricolage+Grotesque
+- JetBrains Mono v24 (JetBrains) - https://fonts.google.com/specimen/JetBrains+Mono
